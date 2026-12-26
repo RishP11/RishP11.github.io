@@ -5,21 +5,47 @@
 
 % ---------------------------- My Papers
 
-@misc{pomaje2025ageinformationminimizationgoaloriented,
-  title={Age of Information Minimization in Goal-Oriented Communication with Processing and Cost of Actuation Error Constraints}, 
+@unpublished{gokmen2026curie,
+  title={A Cycle-Accurate and Synthesizable {UCIe} Interface for the Agile Design and Co-Simulation of Chiplets},
+  author={Berk Gokmen and Rishabh Pomaje and Erik Kizior and Thierry Tambe},
+  year={2026},
+  note={In preparation. Presented at the Cryptolets Tutorial, ISCA 2026.},
+  abbr={In Prep.},
+  website={https://cryptolets.org/blog/2026/cryptolets-tutorial-isca2026/#speaker2},
+  selected={true},
+  abstract={CURIE (Configurable UCIe for Rapid Integration and Exploration) is the first open-source SystemC UCIe 2.0 digital controller that is synthesizable through an HLS flow. It supports the Streaming protocol with the Raw flit format, configurable datapath widths, and application-defined packet layouts, separating protocol semantics from the UCIe transport stack (Protocol Layer, D2D Adapter, PHY). CURIE is cycle-accurate with respect to synthesized RTL while simulating 3.0-4.0x faster, enabling fast multi-chiplet co-simulation and design-space exploration, demonstrated with a CVA6 host and FlexASR accelerator system-in-package. In a workload-aware case study comparing monolithic and disaggregated designs, the scaled hardware permitted by disaggregation cut end-to-end time by 20.8% on the most compute-bound workload. Synthesized in TSMC 16 nm FinFET, the controller occupies 38,888.9 um^2 and consumes 19.44 mW, with 16 lanes at 4 GT/s (8 GB/s).}
+}
+
+@article{pomaje2026tcom,
+  title={Joint Sampling, Processing, and Actuation Accuracy in Goal-Oriented Communication Beyond Age of Information},
   author={Rishabh S. Pomaje and Jayanth S. and Rajshekhar V. Bhat and Nikolaos Pappas},
-  year={2025},
+  journal={IEEE Transactions on Communications (under review)},
+  year={2026},
+  note={Journal extension of the IEEE INFOCOM 2026 workshop paper. Under review.},
   eprint={2508.07865},
   archivePrefix={arXiv},
   primaryClass={cs.IT},
   url={https://arxiv.org/abs/2508.07865},
-  abbr={Under-Review},
-  preview={aoi_cae.png},
+  abbr={TCOM},
+  preview={tcom_sysmodel.png},
   bibtex_show={true},
   html={https://arxiv.org/html/2508.07865v1},
-  pdf={https://arxiv.org/pdf/2508.07865},
-  pdf={notes_aoi_cae.pdf},
+  selected={true},
   abstract={We study a goal-oriented communication system in which a source monitors an environment that evolves as a discrete-time, two-state Markov chain. At each time slot, a controller decides whether to sample the environment and if so whether to transmit a raw or processed sample, to the controller. Processing improves transmission reliability over an unreliable wireless channel, but incurs an additional cost. The objective is to minimize the long-term average age of information (AoI), subject to constraints on the costs incurred at the source and the cost of actuation error (CAE), a semantic metric that assigns different penalties to different actuation errors. Although reducing AoI can potentially help reduce CAE, optimizing AoI alone is insufficient, as it overlooks the evolution of the underlying process. For instance, faster source dynamics lead to higher CAE for the same average AoI, and different AoI trajectories can result in markedly different CAE under identical average AoI. To address this, we propose a stationary randomized policy that achieves an average AoI within a bounded multiplicative factor of the optimal among all feasible policies. Extensive numerical experiments are conducted to characterize system behavior under a range of parameters. These results offer insights into the feasibility of the optimization problem, the structure of near-optimal actions, and the fundamental trade-offs between AoI, CAE, and the costs involved.}
+}
+
+@inproceedings{pomaje2026infocom,
+  title={Beyond Age of Information: Joint Optimization of Sampling, Processing, and Actuation Accuracy in Goal-Oriented Communication},
+  author={Rishabh S. Pomaje and Jayanth S. and Rajshekhar V. Bhat and Nikolaos Pappas},
+  booktitle={IEEE INFOCOM 2026 - IEEE Conference on Computer Communications Workshops (ASoI)},
+  year={2026},
+  pages={1--6},
+  doi={10.1109/INFOCOM59046.2026.11571526},
+  abbr={INFOCOM},
+  preview={aoi_cae.png},
+  bibtex_show={true},
+  selected={true},
+  abstract={We model a sensing-actuation system in which a source observes a two-state Markov environment over an unreliable channel. In each slot, the source idles, sends a raw observation, or sends a processed packet that costs more to produce but is smaller and more likely to be delivered. We minimize the average age of information (AoI) subject to constraints on the source cost and the cost of actuation error (CAE). The optimal stationary randomized policy is characterized by the upper concave envelope of per-action cost/success-probability pairs, which identifies when raw, processed, or mixed transmission is required, and is shown to be within a factor of two of the optimum. We also show that AoI alone does not determine CAE and does not suffice for optimal decision-making.}
 }
 
 @misc{arvind2024karushkuhntuckerconditiontrainedneuralnetworks,

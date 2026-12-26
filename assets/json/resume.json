@@ -3,8 +3,44 @@
     "name": "Rishabh Sharad Pomaje",
     "email": "rishabhpomaje11@gmail.com",
     "url": "https://rishp11.github.io/",
-    "summary": "An Electrical Engineering student with a strong foundation. Interested to do research in Computer Architecture, Digital VLSI Design, Communication Systems, Embedded Systems, and Machine Learning. Driven by a commitment to continuous learning and a passion for tackling complex, interdisciplinary challenges. Eager to contribute to cutting-edge research."
+    "summary": "M.S. student in Electrical Engineering at Stanford University. Research interests: memory-centric hardware architectures and accelerator design for AI/ML workloads, including architectures with emerging memories beyond SRAM (gain-cell eDRAM, FeFET, compute-in-memory), retention-aware compilation and data mapping, multi-chiplet designs, and HLS-based agile hardware design.",
+    "label": "M.S. Electrical Engineering, Stanford University"
   },
+  "work": [
+    {
+      "name": "Tambe Lab, Stanford University",
+      "position": "Graduate Researcher (advisor: Prof. Thierry Tambe)",
+      "location": "Stanford, CA",
+      "startDate": "2026-07",
+      "summary": "Chiplet interconnects and RISC-V SoC integration for ML accelerators.",
+      "highlights": [
+        "CURIE: open-source, synthesizable SystemC UCIe 2.0 controller for chiplet co-simulation and design-space exploration.",
+        "GF28 SoC: RISC-V platform with an emerging-memory compute-in-memory macro, taped out in GlobalFoundries 28 nm.",
+        "uVLA: Contributed to the verification and SoC integration of a multi-chiplet SiP design."
+      ]
+    },
+    {
+      "name": "Stanford University",
+      "position": "Teaching Assistant, EE 271: Introduction to VLSI Systems",
+      "location": "Stanford, CA",
+      "startDate": "2026-09",
+      "endDate": "2026-12",
+      "summary": "",
+      "highlights": []
+    },
+    {
+      "name": "Indian Institute of Technology Dharwad",
+      "position": "Undergraduate Researcher (advisor: Prof. Rajshekhar V. Bhat)",
+      "location": "Dharwad, India",
+      "startDate": "2024-01",
+      "endDate": "2025-07",
+      "summary": "Optimization, learning, and communication.",
+      "highlights": [
+        "Goal-oriented communication with Prof. Nikolaos Pappas (Linköping University): IEEE INFOCOM 2026 workshop paper; journal version under review at IEEE Transactions on Communications.",
+        "Two arXiv preprints: learned short codes for fading channels, and KKT-condition-trained neural networks."
+      ]
+    }
+  ],
   "education": [
     {
       "institution": "Stanford University",
@@ -14,7 +50,11 @@
       "studyType": "M.S.",
       "startDate": "2025-09",
       "endDate": "2027-06",
-      "courses": []
+      "courses": [
+        "Focus: computer architecture, hardware accelerators for ML, and digital VLSI.",
+        "Coursework: Computer Systems Architecture, Digital Systems Architecture, Differentiated Memory Systems, Hardware Accelerators for Machine Learning, Introduction to VLSI Systems, Compilers, Machine Learning, Software Techniques for Emerging Hardware."
+      ],
+      "score": "4.06/4.3"
     },
     {
       "institution": "Indian Institute of Technology Dharwad",
@@ -24,24 +64,34 @@
       "studyType": "B.Tech",
       "startDate": "2021-12",
       "endDate": "2025-07",
-      "courses": ["Digital Systems and Lab, Digital Signal Processing, Microprocessors and Microcontrollers, Digital Communication and Coding Theory, Wireless Communications, VLSI Design, Embedded Systems Design and Lab, Next-Generation Wireless Networks, Mathematics for Data Science, Probability Models and Applications, Pattern Recognition and Machine Learning, Optimization Theory and Algorithms."]
-    }
-  ],
-  "awards": [
-    {
-      "title": "President of India Gold Medal",
-      "date": "2025-07-19",
-      "awarder": "IIT Dharwad",
-      "summary": "Awarded to the student demonstrating outstanding academic performance."
+      "courses": [
+        "GPA 9.83/10.0. Rank 1 in the department and the institute.",
+        "Digital Systems and Lab, Digital Signal Processing, Microprocessors and Microcontrollers, Digital Communication and Coding Theory, Wireless Communications, VLSI Design, Embedded Systems Design and Lab, Next-Generation Wireless Networks, Mathematics for Data Science, Probability Models and Applications, Pattern Recognition and Machine Learning, Optimization Theory and Algorithms."
+      ],
+      "score": "9.83/10.0"
     }
   ],
   "publications": [
     {
-      "name": "Age of Information Minimization in Goal-Oriented Communication with Processing and Cost of Actuation Error Constraints",
-      "publisher": "arXiv (submitted to IEEE Transactions on Communications; under-review)",
-      "releaseDate": "2025-06",
+      "name": "A Cycle-Accurate and Synthesizable UCIe Interface for the Agile Design and Co-Simulation of Chiplets",
+      "publisher": "In preparation (B. Gokmen, R. Pomaje, E. Kizior, T. Tambe)",
+      "releaseDate": "2026",
+      "url": "https://cryptolets.org/blog/2026/cryptolets-tutorial-isca2026/#speaker2",
+      "summary": "Presented at the Cryptolets Tutorial, International Symposium on Computer Architecture (ISCA) 2026."
+    },
+    {
+      "name": "Joint Sampling, Processing, and Actuation Accuracy in Goal-Oriented Communication Beyond Age of Information",
+      "publisher": "IEEE Transactions on Communications (submitted, under review)",
+      "releaseDate": "2026",
       "url": "https://arxiv.org/abs/2508.07865",
-      "summary": "We study a goal-oriented communication system in which a source monitors an environment that evolves as a discrete-time, two-state Markov chain. At each time slot, a controller decides whether to sample the environment and if so whether to transmit a raw or processed sample, to the controller. Processing improves transmission reliability over an unreliable wireless channel, but incurs an additional cost. The objective is to minimize the long-term average age of information (AoI), subject to constraints on the costs incurred at the source and the cost of actuation error (CAE), a semantic metric that assigns different penalties to different actuation errors."
+      "summary": "Journal extension of the IEEE INFOCOM 2026 workshop paper."
+    },
+    {
+      "name": "Beyond Age of Information: Joint Optimization of Sampling, Processing, and Actuation Accuracy in Goal-Oriented Communication",
+      "publisher": "IEEE INFOCOM 2026 Workshops",
+      "releaseDate": "2026",
+      "url": "https://doi.org/10.1109/INFOCOM59046.2026.11571526",
+      "summary": "First-author paper presented at the IEEE INFOCOM 2026 ASoI Workshop."
     },
     {
       "name": "Karush-Kuhn-Tucker Condition-Trained Neural Networks (KKT Nets)",
@@ -60,43 +110,87 @@
   ],
   "projects": [
     {
+      "name": "GF28 SoC: RISC-V Platform with Emerging-Memory Compute-in-Memory",
+      "summary": "Tambe Lab, Stanford University. GlobalFoundries 28 nm tape-out.",
+      "highlights": [
+        "Built and verified a modular RISC-V SoC platform from open-source processors, interconnect, and peripheral IP for integrating and evaluating ML accelerators. Designed a custom AXI-based SRAM controller and the digital front-end for a gain-cell/FeFET-based compute-in-memory (CIM) macro.",
+        "Integrated the CIM macro into the SoC, verified system-level functionality through mixed-signal simulation, and handed off the synthesized 4 mm² design.",
+        "Tools: SystemVerilog, AXI, Cadence Xcelium and Spectre AMS Designer, Synopsys Design Compiler, Cadence Virtuoso, bare-metal software bring-up."
+      ],
+      "startDate": "2026"
+    },
+    {
+      "name": "CURIE: Configurable UCIe for Rapid Integration and Exploration",
+      "summary": "Tambe Lab, Stanford University. Presented at the Cryptolets Tutorial, ISCA 2026.",
+      "highlights": [
+        "Contributed to the first open-source SystemC UCIe 2.0 digital controller synthesizable through an HLS flow (Streaming protocol, Raw flit format, configurable datapaths, application-defined packet layouts). Responsible for the Protocol Layer, top-level integration, and verification.",
+        "Cycle-accurate with respect to synthesized RTL with 3.0-4.0x faster simulation; demonstrated with a CVA6 host + FlexASR accelerator system-in-package.",
+        "Disaggregation-enabled hardware scaling cut end-to-end time by 20.8% on the most compute-bound workload. TSMC 16 nm: 38,888.9 µm², 19.44 mW, 16 lanes at 4 GT/s."
+      ],
+      "startDate": "2026"
+    },
+    {
       "name": "DVB-S2X Implementation",
       "summary": "Digital Video Broadcasting using Satellites Version 2 extension. ETSI standards implementation on a FPGA board. A part of ISRO RESPOND project. Supervised by Prof. Rajshekhar V. Bhat, IIT Dharwad",
-      "highlights": ["Jointly developed a primitive FPGA implementation in Verilog of the transmitter sub-system. Responsible for CRC-8 Encoder, Scrambler, BCH Encoder and other minor modules.", "Skills: Digital System Design, FPGA, HDL Coding, Matlab Coding and scripting", "Tools and Hardware: Vivado by AMD, Pynq-Z2 Development Board"],
+      "highlights": [
+        "Jointly developed a primitive FPGA implementation in Verilog of the transmitter sub-system. Responsible for CRC-8 Encoder, Scrambler, BCH Encoder and other minor modules.",
+        "Skills: Digital System Design, FPGA, HDL Coding, Matlab Coding and scripting",
+        "Tools and Hardware: Vivado by AMD, Pynq-Z2 Development Board"
+      ],
       "startDate": "2023-08",
       "endDate": "2024-04"
     },
     {
       "name": "Ultrasonic Sensor-based Parking Assist System",
       "summary": "EE 615 Embedded Systems Design Course Project, IIT Dharwad",
-      "highlights": ["Developed a automotive parking sensor using TI TM4C123GH6PM microcontroller. The distance was captured using Ultrasonic sensor and displayed on small monochrome OLED display. Drivers for the OLED display were written from scratch.", "Embedded C coding (for Tiva Board), I2C communication for SSD1306-based OLED.", "Tools and Hardware: Code Composer Studio, Tiva C series TM4C123G LaunchPad Board, HC-SR04 sensor, 0.96in SSD1306 OLED display."],
+      "highlights": [
+        "Developed a automotive parking sensor using TI TM4C123GH6PM microcontroller. The distance was captured using Ultrasonic sensor and displayed on small monochrome OLED display. Drivers for the OLED display were written from scratch.",
+        "Embedded C coding (for Tiva Board), I2C communication for SSD1306-based OLED.",
+        "Tools and Hardware: Code Composer Studio, Tiva C series TM4C123G LaunchPad Board, HC-SR04 sensor, 0.96in SSD1306 OLED display."
+      ],
       "startDate": "2023-08",
       "endDate": "2024-04"
     }
   ],
+  "awards": [
+    {
+      "title": "President of India Gold Medal",
+      "date": "2025-07-19",
+      "awarder": "IIT Dharwad",
+      "summary": "Awarded for outstanding academic performance across all departments."
+    }
+  ],
   "skills": [
     {
-      "name": "Programming",
-      "level": "Master",
+      "name": "Programming Languages",
+      "level": "",
       "icon": "fa-solid fa-hashtag",
       "keywords": [
-        "C, C++, Python, Matlab, Verilog (HDL), Intel 8085/8051 assembly."
+        "C/C++, SystemVerilog, Verilog, SystemC, Python, MATLAB."
       ]
     },
     {
-      "name": "Libraries",
-      "level": "Master",
+      "name": "EDA Tools",
+      "level": "",
       "icon": "fa-solid fa-hashtag",
       "keywords": [
-        "TensorFlow, PyTorch, OpenCV, Matplotlib, Seaborn, NumPy, Pandas, Scikit-Learn."
+        "Siemens Catapult HLS, Synopsys Design Compiler, Synopsys VCS, Siemens PowerPro, Cadence Xcelium, Cadence Virtuoso, AMD Vivado."
       ]
     },
     {
-      "name": "Tools and Software",
-      "level": "Master",
+      "name": "Protocols/ISAs",
+      "level": "",
       "icon": "fa-solid fa-hashtag",
       "keywords": [
-        "Git VCS, KiCad, SPICE tools, AMD Vivado, Code Composer Studio, Inkscape,LaTeX."
+        "UCIe 2.0, ARM AMBA family (AXI4, AHB, APB), RISC-V, MIPS, ARM."
+      ]
+    },
+    {
+      "name": "Misc.",
+      "level": "",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Git, Linux, Inkscape, LaTeX."
       ]
     }
   ],
