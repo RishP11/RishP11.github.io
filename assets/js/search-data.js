@@ -62,7 +62,26 @@ ninja.data = [{
       },{id: "news-i-received-the-president-of-india-gold-medal-for-outstanding-academic-performance-during-my-undergrad",
           title: 'I received the President of India Gold Medal for outstanding academic performance during...',
           description: "",
-          section: "News",},{id: "projects-dvb-s2x",
+          section: "News",},{id: "news-started-my-m-s-in-electrical-engineering-at-stanford-university",
+          title: 'Started my M.S. in Electrical Engineering at Stanford University.',
+          description: "",
+          section: "News",},{id: "news-our-paper-on-goal-oriented-communication-beyond-age-of-information-accepted-at-the-ieee-infocom-2026-asoi-workshop",
+          title: 'Our paper on goal-oriented communication beyond age of information accepted at the IEEE...',
+          description: "",
+          section: "News",},{id: "news-gave-a-talk-an-open-source-and-synthesizable-systemc-ucie-interface-for-connecting-cryptolet-chiplets-at-the-cryptolets-tutorial-isca-2026",
+          title: 'Gave a talk, “An Open-Source and Synthesizable SystemC UCIe Interface for Connecting Cryptolet...',
+          description: "",
+          section: "News",},{id: "projects-gf28-cim-soc",
+          title: 'GF28 CIM SoC',
+          description: "A RISC-V SoC platform with an emerging-memory compute-in-memory macro, taped out in GlobalFoundries 28 nm",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/0a_gf28_soc/";
+            },},{id: "projects-curie",
+          title: 'CURIE',
+          description: "Configurable UCIe for Rapid Integration and Exploration, an open-source, synthesizable SystemC UCIe 2.0 controller",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/0b_curie/";
+            },},{id: "projects-dvb-s2x",
           title: 'DVB-S2x',
           description: "An ISRO RESPOND Project",
           section: "Projects",handler: () => {
